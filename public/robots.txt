@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /open
+Disallow: /pixel.gif
+
+Sitemap: https://ampersand-grand-rapids-demo.up.railway.app/sitemap.xml

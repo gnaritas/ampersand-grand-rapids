@@ -1,0 +1,76 @@
+{
+  "shop": "Ampersand (Grand Rapids MI)",
+  "slug": "ampersand-grand-rapids",
+  "card": "t_1b580f51",
+  "verified": "2026-11-30 (dispatch re-verify, same run)",
+  "claims": [
+    {
+      "claim": "Name: Ampersand (store; hours page titles the location 'AMPERSAND GR')",
+      "source": "https://www.papillon-press.com/pages/contact-and-hours (owners' own site; browser-verified 2026-11-30) + WZZM-TV 13 On Your Side via Yahoo News",
+      "used_on": ["all pages"]
+    },
+    {
+      "claim": "Address: 943 Fulton St. E, Grand Rapids, MI 49503",
+      "source": "owners' own site Locations & Hours page ('Address: 943 Fulton St. E, Grand Rapids, MI 49503'); geocode 42.962709,-85.647119 via OpenStreetMap Nominatim 2026-11-30",
+      "used_on": ["all pages", "json-ld", "map embed"]
+    },
+    {
+      "claim": "Grand opening: Saturday, November 28 (2026), 9am to 6pm; it was Small Business Saturday",
+      "source": "owners' own site ('Grand Opening: Saturday, November 28 from 9am - to 6pm') + WZZM/Yahoo ('decided Small Business Saturday would be the perfect time for a grand opening')",
+      "used_on": ["home", "story", "contact"]
+    },
+    {
+      "claim": "Owners: Lorilyn Wiering and husband Vernon Wiering",
+      "source": "WZZM-TV 13 On Your Side via Yahoo News 2026-11-28/29: 'said Lorilyn Wiering, who owns the business with her husband, Vernon'",
+      "used_on": ["story"]
+    },
+    {
+      "claim": "Stock: 'an array of pens, planners and other products from around the world'",
+      "source": "WZZM/Yahoo: 'Ampersand is a new stationery store that boasts an array of pens, planners and other products from around the world.'",
+      "used_on": ["home", "shop-and-press", "writing-goods"]
+    },
+    {
+      "claim": "A 1,500 lb operational printing press from 1922 makes 10% or 20% of the store's products",
+      "source": "WZZM/Yahoo: 'The store is home to a 1,500 lbs. operational printing press from 1922. According to co-owner Vernon Wiering, the printing press makes 10% or 20% of the store's products.'",
+      "used_on": ["home", "letterpress", "story"]
+    },
+    {
+      "claim": "Vernon quote: 'This was like the workhorse of a lot of small print shops in the 1900s. If you wanted business cards, they'd set the type and make your business cards. Or if you wanted a menu for a restaurant, it would be printed on a machine like this.'",
+      "source": "WZZM/Yahoo (Vernon Wiering quoted)",
+      "used_on": ["letterpress"]
+    },
+    {
+      "claim": "Lorilyn quote: 'We didn't get into this space until just a couple weeks ago, and our philosophy has just been rough and ready because we wanted to be here for the holiday.'",
+      "source": "WZZM/Yahoo (Lorilyn Wiering quoted)",
+      "used_on": ["story"]
+    },
+    {
+      "claim": "Lorilyn quote: 'This neighborhood is a really special, special place. We have received just the warmest welcome. We couldn't be more pleased.'",
+      "source": "WZZM/Yahoo (Lorilyn Wiering quoted)",
+      "used_on": ["home strip", "story"]
+    },
+    {
+      "claim": "The business's location will shift next door in the future (Lorilyn)",
+      "source": "WZZM/Yahoo: 'The business's location will shift next door in the future, according to Lorilyn'",
+      "used_on": ["story"]
+    },
+    {
+      "claim": "Contact: email hello@papillonstationery.com; 'email us directly to set up an appointment' (owners' published line for their locations, which list the Grand Rapids studio as AMPERSAND GR)",
+      "source": "https://www.papillon-press.com/pages/contact-and-hours — browser-verified live 2026-11-30 06:0x PST",
+      "used_on": ["contact", "privacy", "footer"]
+    },
+    {
+      "claim": "Omitted as unverified: phone number, weekly hours after opening day, prices, product brands, Facebook/Instagram page for the GR store, Papillon Press co-branding",
+      "source": "card verified-facts rule 4 (no invented facts); GBP absent; no social found for GR store 2026-11-30",
+      "used_on": ["n/a"]
+    }
+  ],
+  "no_site_evidence": {
+    "gbp": "listing absent (NOPID); address query = street geocode only; embed re-probe 2026-11-30 301/NOPID",
+    "ampersandgr.com": "RDAP registered 2026-07-12 (Network Solutions, private); serves 403 openresty, zero content, zero Wayback captures — owner-held placeholder, no-site stands (re-curled 2026-11-30)",
+    "papillonstationery.com": "Shopify password wall 'coming soon' (browser-verified 2026-11-30) — parent brand domain mid-migration, not the GR shop's site",
+    "ampersandpress.com": "HOMONYM: educational-games publisher (Lou Haller, © 2015, 800-624-4263), RDAP registered 1997-07-29 — unrelated to Wierings (dispatch probe 2026-11-30)",
+    "ampersandmichigan.com": "registered 2012-11-05, zero A record, connects nowhere — placeholder (dispatch probe 2026-11-30)",
+    "variant_matrix": "ampersandstationery.* / ampersandgrstationery / ampersandstationers / 943fultonstreet.com / ampersand-gr.com / ampersandgrandrapids.com — no A records (re-digged 2026-11-30)"
+  }
+}
