@@ -1,0 +1,48 @@
+{
+ "slug": "ampersand-grand-rapids",
+ "biz": "Ampersand Stationery",
+ "matched_name": "Stationery store",
+ "matched_addr": "",
+ "fid": "0x8819b370348eacf7:0x9b5811e2cd608941",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-03T13:26:55-0800",
+ "count": 5,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "bytes": 210290,
+   "w": 900,
+   "h": 675,
+   "sha256": "c34fbf519661c913"
+  },
+  {
+   "file": "photo-2.jpg",
+   "bytes": 287606,
+   "w": 900,
+   "h": 675,
+   "sha256": "34555169c39503f5"
+  },
+  {
+   "file": "photo-3.jpg",
+   "bytes": 85352,
+   "w": 900,
+   "h": 675,
+   "sha256": "be0da2696c745a50"
+  },
+  {
+   "file": "photo-4.jpg",
+   "bytes": 180998,
+   "w": 900,
+   "h": 675,
+   "sha256": "462ffec37ecbac8b"
+  },
+  {
+   "file": "photo-5.jpg",
+   "bytes": 76816,
+   "w": 900,
+   "h": 675,
+   "sha256": "48758527a4f97b6e"
+  }
+ ],
+ "photos_available_on_listing": 10
+}
